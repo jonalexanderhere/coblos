@@ -1,0 +1,29 @@
+{
+  "name": "sistem-pemilihan-osis",
+  "version": "1.0.0",
+  "description": "Sistem Pemilihan Digital OSIS dengan TypeScript",
+  "main": "dist/script.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "serve": "python -m http.server 8000",
+    "start": "npm run build && npm run serve"
+  },
+  "keywords": [
+    "pemilihan",
+    "osis",
+    "typescript",
+    "voting",
+    "digital"
+  ],
+  "author": "TJKT dan MPK",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/chart.js": "^2.9.41",
+    "typescript": "^5.9.2",
+    "@types/node": "^20.0.0"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.0"
+  }
+}

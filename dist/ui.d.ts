@@ -1,0 +1,46 @@
+import { VotingSystem } from './voting';
+import { ToastType, ModalOptions } from './types';
+export declare class UIManager {
+    private votingSystem;
+    private realtimeManager;
+    private performanceMonitor;
+    private domBatcher;
+    private paslonChart;
+    private unsubscribeRealtime;
+    private debouncedUpdate;
+    constructor(votingSystem: VotingSystem);
+    private initializeEventListeners;
+    private setupRealtimeListener;
+    private handleRealtimeUpdate;
+    private shouldUpdateUI;
+    destroy(): void;
+    private handleVoterFormSubmit;
+    private handleVoteSubmission;
+    private handleResetVote;
+    private handleExportData;
+    private handleExportResults;
+    private handleSearchVoters;
+    private handleTabSwitch;
+    updateAllDisplays(): void;
+    updateCandidatesDisplay(): void;
+    private selectPaslon;
+    updateResults(): void;
+    private updateStats;
+    private updateCharts;
+    private updatePaslonChart;
+    private updateResultsTable;
+    updateVotersTable(): void;
+    private filterVoters;
+    private switchTab;
+    showToast(message: string, type?: ToastType): void;
+    showModal(options: ModalOptions): void;
+    private hideModal;
+    private confirmModalAction;
+    private resetVoteForm;
+    private enableSubmitButton;
+    private disableSubmitButton;
+    private generateVotersCSV;
+    private generateResultsCSV;
+    private downloadCSV;
+}
+//# sourceMappingURL=ui.d.ts.map
